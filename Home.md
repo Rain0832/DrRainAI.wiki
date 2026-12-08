@@ -1,1 +1,11 @@
-Welcome to the DrRainAI wiki!
+# DrRainAI
+
+DrRainAI 面向健康信息辅助场景。它提供一般信息参考，不用于诊断、处方或替代专业医疗判断。
+
+## 使用帮助
+
+- [用户指南](USER_GUIDE.md)：账号登录、提问、查看会话历史和常见问题。
+- [医疗安全提示](USER_GUIDE.md#医疗安全提示)
+- [隐私与账号安全](USER_GUIDE.md#隐私与账号安全)
+
+本指南适用于已启用 DrRainAI 的部署。实际可用功能、数据处理方式及联系方式以部署方说明为准。
